@@ -1,0 +1,748 @@
+{
+  "tender": {
+    "title": "SUPPLY AND DELIVERY OF MEDICAL EQUIPMENT ITEMS FOR AMREF HEALTH AFRICA IN ETHIOPIA",
+    "reference": "AMREF_ET/25/09/2024-005"
+  },
+  "products": [
+    {
+      "product_name": "Delivery Bed (Imported)",
+      "quantity": 16,
+      "technical_requirements": [
+        {
+          "parameter": "number_of_sections",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 2.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Bed, labour and delivery, 2 sections."
+        },
+        {
+          "parameter": "padded_mattress",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "All sections fit with padded mattress, detachable from bed for easy cleaning",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "All sections fit with padded mattress, detachable from bed for easy cleaning."
+        },
+        {
+          "parameter": "mattress_cover_zipper",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Mattress covers removable via side zipper."
+        },
+        {
+          "parameter": "frame_material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "epoxy coated tubular steel",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Frame: epoxy coated tubular steel."
+        },
+        {
+          "parameter": "mattress_density",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 30.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "kg/m3",
+          "original_requirement": "Mattress: high-density polyurethane foam, density approx. 30 kg/m3."
+        },
+        {
+          "parameter": "frame_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 40.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "mm",
+          "original_requirement": "Frame, diameter: approx. 40 mm."
+        },
+        {
+          "parameter": "swivel_castors_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 120.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "mm",
+          "original_requirement": "Swivel castors, diameter: approx. 120mm."
+        },
+        {
+          "parameter": "mattress_height",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 100.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "mm",
+          "original_requirement": "Mattress: approx. 100 mm (h)"
+        },
+        {
+          "parameter": "carrying_capacity",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 150.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "kg",
+          "original_requirement": "Carrying capacity: approx. 150 kg."
+        }
+      ]
+    },
+    {
+      "product_name": "Examination Couch (Imported)",
+      "quantity": 10,
+      "technical_requirements": [
+        {
+          "parameter": "number_of_sections",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 2.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Table, examination in 2 sections."
+        },
+        {
+          "parameter": "frame_material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "epoxy coated tubular steel",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Frame: epoxy coated tubular steel."
+        },
+        {
+          "parameter": "upholstery_density",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 30.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "kg/m3",
+          "original_requirement": "Upholstery: high-density polyurethane foam, density approx. 30 kg/m3."
+        },
+        {
+          "parameter": "frame_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 30.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "mm",
+          "original_requirement": "Frame, diameter: approx. 30 mm."
+        },
+        {
+          "parameter": "upholstery_height",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 50.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "mm",
+          "original_requirement": "Upholstery: approx. 50 mm (h)"
+        },
+        {
+          "parameter": "carrying_capacity",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 150.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "kg",
+          "original_requirement": "Carrying capacity: approx. 150kg."
+        }
+      ]
+    },
+    {
+      "product_name": "Examination Light",
+      "quantity": 5,
+      "technical_requirements": [
+        {
+          "parameter": "stand_height",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 1.6,
+          "min_value": null,
+          "max_value": null,
+          "unit": "m",
+          "original_requirement": "Mobile examination light on heavy sturdy stand, height approx 1.60 m"
+        },
+        {
+          "parameter": "halogen_bulb_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 12.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "V",
+          "original_requirement": "Single lamp with halogen bulb: 12V / 20W"
+        },
+        {
+          "parameter": "halogen_bulb_wattage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 20.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "W",
+          "original_requirement": "Single lamp with halogen bulb: 12V / 20W"
+        },
+        {
+          "parameter": "maximum_illumination",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 20000.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "lux",
+          "original_requirement": "Maximum illumination approx.: 20.000 lux (at 40 cm)"
+        },
+        {
+          "parameter": "colour_temperature",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 4000.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "K",
+          "original_requirement": "Colour temperature, approx: 4000 K"
+        },
+        {
+          "parameter": "power_supply_voltage",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "220 V± 10%",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Power supply: 220 V± 10%, 50 Hz"
+        },
+        {
+          "parameter": "power_supply_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 50.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "Hz",
+          "original_requirement": "Power supply: 220 V± 10%, 50 Hz"
+        },
+        {
+          "parameter": "power_consumption",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 25.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "W",
+          "original_requirement": "Power consumption: approx: 25 W/ describe"
+        }
+      ]
+    },
+    {
+      "product_name": "Automatic Blood Pressure Monitor (BP Apparatus)",
+      "quantity": 15,
+      "technical_requirements": [
+        {
+          "parameter": "display_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "LCD Digital Display",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Display: - LCD Digital Display"
+        },
+        {
+          "parameter": "measuring_principle",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Oscillometric method",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Measuring principle: - Oscillometric method"
+        },
+        {
+          "parameter": "measuring_localization",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Upper arm",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Measuring localization: - Upper arm"
+        },
+        {
+          "parameter": "pressure_measurement_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 0.0,
+          "max_value": 250.0,
+          "unit": "mmHg",
+          "original_requirement": "Pressure Measurement Range: - 0 ~ 250 mmHg"
+        },
+        {
+          "parameter": "pressure_measurement_accuracy",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "±3 mmHg",
+          "min_value": null,
+          "max_value": null,
+          "unit": "mmHg",
+          "original_requirement": "Pressure measurement accuracy ±3 mmHg and accuracy according to validation protocol."
+        },
+        {
+          "parameter": "systolic_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 60.0,
+          "max_value": 250.0,
+          "unit": "mmHg",
+          "original_requirement": "Systolic (mmHg) i. 60–250 (for adult patients)"
+        },
+        {
+          "parameter": "diastolic_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 30.0,
+          "max_value": 150.0,
+          "unit": "mmHg",
+          "original_requirement": "Diastolic (mm Hg), i. 30–150mmHg (for adult patients)"
+        },
+        {
+          "parameter": "pulse_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 30.0,
+          "max_value": 200.0,
+          "unit": "beats per min",
+          "original_requirement": "Pulse (beats per min), i. 30–200adult"
+        },
+        {
+          "parameter": "pulse_accuracy",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "± 5%",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Accuracy + 5% of the readout value"
+        },
+        {
+          "parameter": "inflation_pressure_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 150.0,
+          "max_value": 250.0,
+          "unit": "mm Hg",
+          "original_requirement": "Inflation pressure (mm Hg) i. 150–250 for adults, adjustable or automatically set preferred."
+        },
+        {
+          "parameter": "measurement_interval_choices",
+          "requirement_type": "numeric_minimum",
+          "operator": ">=",
+          "value": 5.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Measurement interval, min: User selectable: ≥ 5 choices."
+        },
+        {
+          "parameter": "measurement_time",
+          "requirement_type": "numeric_maximum",
+          "operator": "<=",
+          "value": 60.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "s",
+          "original_requirement": "User selectable measurement time (s) less than or equal to 60(s). Automatic 0 required."
+        }
+      ]
+    },
+    {
+      "product_name": "Normal Delivery Set (Kit)",
+      "quantity": 10,
+      "technical_requirements": [
+        {
+          "parameter": "number_of_instruments",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 16.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Set consists of 16 instruments."
+        }
+      ]
+    },
+    {
+      "product_name": "Pinard Fetoscope",
+      "quantity": 16,
+      "technical_requirements": [
+        {
+          "parameter": "type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Foetal heart stethoscope, Monaural.",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Foetal heart stethoscope, Monaural."
+        },
+        {
+          "parameter": "material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "unbreakable plastic or aluminum",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Made of unbreakable plastic or aluminum."
+        },
+        {
+          "parameter": "earpiece_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 5.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "Earpiece, diameter approx 5 cm."
+        },
+        {
+          "parameter": "length",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 15.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "Length, approx 15 cm."
+        },
+        {
+          "parameter": "estimated_weight",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 0.04,
+          "min_value": null,
+          "max_value": null,
+          "unit": "kg",
+          "original_requirement": "estimated weight: 0.040 kg"
+        },
+        {
+          "parameter": "estimated_volume",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 0.48,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cdm",
+          "original_requirement": "estimated volume: 0.480 cdm"
+        }
+      ]
+    },
+    {
+      "product_name": "Baby Scale",
+      "quantity": 16,
+      "technical_requirements": [
+        {
+          "parameter": "capacity",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 20.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "kg",
+          "original_requirement": "Capacity: 20kg"
+        },
+        {
+          "parameter": "division",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 10.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "g",
+          "original_requirement": "Division: 10g"
+        },
+        {
+          "parameter": "battery_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 9.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "V",
+          "original_requirement": "Battery operated by using 9 V., battery (to be included)"
+        },
+        {
+          "parameter": "tray_detachable",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Detachable"
+        }
+      ]
+    },
+    {
+      "product_name": "Infant Radiant Warmer",
+      "quantity": 3,
+      "technical_requirements": [
+        {
+          "parameter": "overhead_examination_light_wattage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 40.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "W",
+          "original_requirement": "Overhead exanimation light: 2 x 40 W halogen spot, with dimming function"
+        },
+        {
+          "parameter": "preset_skin_temperature_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 34.0,
+          "max_value": 38.0,
+          "unit": "C",
+          "original_requirement": "Preset skin temperature, range approx.: 34 to 38 C, increments 0.1 C"
+        },
+        {
+          "parameter": "preset_skin_temperature_increments",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 0.1,
+          "min_value": null,
+          "max_value": null,
+          "unit": "C",
+          "original_requirement": "Preset skin temperature, range approx.: 34 to 38 C, increments 0.1 C"
+        },
+        {
+          "parameter": "skin_temperature_monitoring_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 30.0,
+          "max_value": 42.0,
+          "unit": "C",
+          "original_requirement": "Skin temperature monitoring via sensor, range: 30 to 42 C (sensitivity 0.2 C)"
+        },
+        {
+          "parameter": "skin_temperature_monitoring_sensitivity",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 0.2,
+          "min_value": null,
+          "max_value": null,
+          "unit": "C",
+          "original_requirement": "Skin temperature monitoring via sensor, range: 30 to 42 C (sensitivity 0.2 C)"
+        },
+        {
+          "parameter": "preset_heater_output_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 0.0,
+          "max_value": 100.0,
+          "unit": "%",
+          "original_requirement": "Preset heater output: 0 to 100 %, in 10 % increments"
+        },
+        {
+          "parameter": "preset_heater_output_increments",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 10.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "%",
+          "original_requirement": "Preset heater output: 0 to 100 %, in 10 % increments"
+        },
+        {
+          "parameter": "integrated_timer_preset_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 1.0,
+          "max_value": 59.0,
+          "unit": "min",
+          "original_requirement": "Integrated timer, preset: 1 to 59 min with up/down count feature, increments 1 min"
+        },
+        {
+          "parameter": "integrated_timer_increments",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 1.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "min",
+          "original_requirement": "Integrated timer, preset: 1 to 59 min with up/down count feature, increments 1 min"
+        },
+        {
+          "parameter": "power_requirement_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 220.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "V",
+          "original_requirement": "Power requirement: 220 V / 50 Hz"
+        },
+        {
+          "parameter": "power_requirement_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 50.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "Hz",
+          "original_requirement": "Power requirement: 220 V / 50 Hz"
+        },
+        {
+          "parameter": "power_consumption",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 800.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "W",
+          "original_requirement": "Power consumption, approx.: 800 W / describe"
+        }
+      ]
+    },
+    {
+      "product_name": "Spectrophotometer",
+      "quantity": 3,
+      "technical_requirements": [
+        {
+          "parameter": "type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Fully Automated type",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Fully Automated type"
+        },
+        {
+          "parameter": "wavelength_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 190.0,
+          "max_value": 1100.0,
+          "unit": "nm",
+          "original_requirement": "Wavelength range of 190 to 1100nm."
+        },
+        {
+          "parameter": "optical_bandwidth",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 5.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "nm",
+          "original_requirement": "Optical bandwidth of approximately 5nm."
+        },
+        {
+          "parameter": "wavelength_accuracy",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 1.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "nm",
+          "original_requirement": "Wavelength accuracy of +1.0nm."
+        },
+        {
+          "parameter": "voltage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 220.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "V",
+          "original_requirement": "Voltage 220V, 50 Hz."
+        },
+        {
+          "parameter": "frequency",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 50.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "Hz",
+          "original_requirement": "Voltage 220V, 50 Hz."
+        }
+      ]
+    },
+    {
+      "product_name": "Haematocrit Centrifuge",
+      "quantity": 3,
+      "technical_requirements": [
+        {
+          "parameter": "maximum_speed",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 12000.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "rpm",
+          "original_requirement": "Maximum speed around 12000 rpm, digital display"
+        },
+        {
+          "parameter": "timer_duration",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 15.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "minute",
+          "original_requirement": "around 15-minute timer"
+        },
+        {
+          "parameter": "power_requirements_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 220.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "V",
+          "original_requirement": "power requirements: 220 V/50 Hz"
+        },
+        {
+          "parameter": "power_requirements_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 50.0,
+          "min_value": null,
+          "max_value": null,
+          "unit": "Hz",
+          "original_requirement": "power requirements: 220 V/50 Hz"
+        }
+      ]
+    }
+  ]
+}

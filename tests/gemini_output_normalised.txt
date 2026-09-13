@@ -1,0 +1,644 @@
+{
+  "tender": {
+    "reference": "AMREF_ET/25/09/2024-005",
+    "title": "SUPPLY AND DELIVERY OF MEDICAL EQUIPMENT ITEMS FOR AMREF HEALTH AFRICA IN ETHIOPIA"
+  },
+  "products": [
+    {
+      "product_name": "Delivery Bed (Imported)",
+      "technical_requirements": [
+        {
+          "parameter": "sections",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "2 sections"
+        },
+        {
+          "parameter": "padded_mattress",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "removable_mattress_cover",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "frame_material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "epoxy coated tubular steel"
+        },
+        {
+          "parameter": "corrosion_resistance",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "mattress_density",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 30
+        },
+        {
+          "parameter": "body_section_length",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 1000
+        },
+        {
+          "parameter": "body_section_width",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 900
+        },
+        {
+          "parameter": "body_section_height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 750
+        },
+        {
+          "parameter": "leg_section_length",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 900
+        },
+        {
+          "parameter": "leg_section_width",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 850
+        },
+        {
+          "parameter": "leg_section_height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 750
+        },
+        {
+          "parameter": "frame_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 40
+        },
+        {
+          "parameter": "swivel_castors_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 120
+        },
+        {
+          "parameter": "mattress_height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 100
+        },
+        {
+          "parameter": "carrying_capacity",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 150
+        }
+      ],
+      "quantity": 16
+    },
+    {
+      "product_name": "Examination Couch (Imported)",
+      "technical_requirements": [
+        {
+          "parameter": "sections",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "2 sections"
+        },
+        {
+          "parameter": "height_adjustable_support",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "adjustable_backrest",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "frame_material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "epoxy coated tubular steel"
+        },
+        {
+          "parameter": "upholstery_density",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 30
+        },
+        {
+          "parameter": "length",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 1800
+        },
+        {
+          "parameter": "width",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 550
+        },
+        {
+          "parameter": "height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 750
+        },
+        {
+          "parameter": "frame_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 30
+        },
+        {
+          "parameter": "upholstery_height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 50
+        },
+        {
+          "parameter": "carrying_capacity",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 150
+        }
+      ],
+      "quantity": 10
+    },
+    {
+      "product_name": "Examination Light",
+      "technical_requirements": [
+        {
+          "parameter": "mobility",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "mobile"
+        },
+        {
+          "parameter": "stand_height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 1.6
+        },
+        {
+          "parameter": "swivel_castors_count",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 5
+        },
+        {
+          "parameter": "halogen_bulb_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 12
+        },
+        {
+          "parameter": "halogen_bulb_power",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 20
+        },
+        {
+          "parameter": "maximum_illumination",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 20000
+        },
+        {
+          "parameter": "color_temperature",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 4000
+        },
+        {
+          "parameter": "power_supply_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 220
+        },
+        {
+          "parameter": "power_supply_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 50
+        },
+        {
+          "parameter": "power_consumption",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 25
+        }
+      ],
+      "quantity": 5
+    },
+    {
+      "product_name": "Automatic Blood Pressure Monitor (BP Apparatus)",
+      "technical_requirements": [
+        {
+          "parameter": "display_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "LCD Digital Display"
+        },
+        {
+          "parameter": "measurement_method",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Oscillometric method"
+        },
+        {
+          "parameter": "measurement_localization",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Upper arm"
+        },
+        {
+          "parameter": "pressure_measurement_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "pressure_measurement_accuracy",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 3
+        },
+        {
+          "parameter": "systolic_pressure_range_adult",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "diastolic_pressure_range_adult",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "pulse_rate_range_adult",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "pulse_accuracy",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 5
+        },
+        {
+          "parameter": "auto_deflate_pressure",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 300
+        },
+        {
+          "parameter": "measurement_time",
+          "requirement_type": "numeric_maximum",
+          "operator": "<=",
+          "value": 60
+        }
+      ],
+      "quantity": 15
+    },
+    {
+      "product_name": "Normal Delivery Set (Kit)",
+      "technical_requirements": [
+        {
+          "parameter": "number_of_instruments",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 16
+        },
+        {
+          "parameter": "kit_contents",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "1 X Bowl Large, 1 X SS Kidney Tray 10″, 1 X Gallipot, 1 X Sponge Holding Forceps 10″, 1 X B.P Handle No. 3, 1 X Needle Holder 8″, 1 X Episiotomy Scissors, 1 X Umbilical Cord Scissors, 2 X Artery Forceps Str. 8″, 2 X Kocher Forceps Str. Long 8″, 2 X Artery Forceps Str. 6″, 1 X Plain Diss. Forceps 8″, 1 X Outlet Forceps"
+        }
+      ],
+      "quantity": 10
+    },
+    {
+      "product_name": "Pinard Fetoscope",
+      "technical_requirements": [
+        {
+          "parameter": "type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Monaural"
+        },
+        {
+          "parameter": "material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "unbreakable plastic or aluminum"
+        },
+        {
+          "parameter": "earpiece_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 5
+        },
+        {
+          "parameter": "length",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 15
+        },
+        {
+          "parameter": "estimated_weight",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 0.04
+        },
+        {
+          "parameter": "estimated_volume",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 0.48
+        }
+      ],
+      "quantity": 16
+    },
+    {
+      "product_name": "Baby Scale",
+      "technical_requirements": [
+        {
+          "parameter": "type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "electronic"
+        },
+        {
+          "parameter": "portability",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "portable"
+        },
+        {
+          "parameter": "capacity",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 20
+        },
+        {
+          "parameter": "division",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 10
+        },
+        {
+          "parameter": "display_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "LCD screen"
+        },
+        {
+          "parameter": "power_supply",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Battery operated by using 9 V battery"
+        },
+        {
+          "parameter": "detachable_tray",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "tray_length",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 500
+        },
+        {
+          "parameter": "tray_width",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 250
+        },
+        {
+          "parameter": "tray_height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 100
+        }
+      ],
+      "quantity": 16
+    },
+    {
+      "product_name": "Infant Radiant Warmer",
+      "technical_requirements": [
+        {
+          "parameter": "mobility",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "mobile freestanding fixed-height overhead radiant warmer"
+        },
+        {
+          "parameter": "castors_count",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 4
+        },
+        {
+          "parameter": "overhead_examination_light",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "2 x 40 W halogen spot, with dimming function"
+        },
+        {
+          "parameter": "preset_skin_temperature_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "skin_temperature_monitoring_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "timer_preset_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "display_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Large LED display"
+        },
+        {
+          "parameter": "length",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 0.9
+        },
+        {
+          "parameter": "width",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 0.8
+        },
+        {
+          "parameter": "height",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 1.9
+        },
+        {
+          "parameter": "power_supply_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 220
+        },
+        {
+          "parameter": "power_supply_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 50
+        },
+        {
+          "parameter": "power_consumption",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 800
+        },
+        {
+          "parameter": "material",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Plastic-reinforced steel"
+        }
+      ],
+      "quantity": 3
+    },
+    {
+      "product_name": "Spectrophotometer",
+      "technical_requirements": [
+        {
+          "parameter": "system_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Fully Automated, Microprocessor-based Spectrophotometer"
+        },
+        {
+          "parameter": "wavelength_range",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null
+        },
+        {
+          "parameter": "measuring_system",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Double beam measuring system"
+        },
+        {
+          "parameter": "optical_bandwidth",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 5
+        },
+        {
+          "parameter": "wavelength_accuracy",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 1
+        },
+        {
+          "parameter": "integral_printer",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "interface",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "RS232 interface"
+        },
+        {
+          "parameter": "power_supply_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 220
+        },
+        {
+          "parameter": "power_supply_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 50
+        }
+      ],
+      "quantity": 3
+    },
+    {
+      "product_name": "Haematocrit Centrifuge",
+      "technical_requirements": [
+        {
+          "parameter": "maximum_speed",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 12000
+        },
+        {
+          "parameter": "display_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "digital display"
+        },
+        {
+          "parameter": "timer_duration",
+          "requirement_type": "numeric_exact",
+          "operator": " reasoning/approximation ",
+          "value": 15
+        },
+        {
+          "parameter": "automatic_brake",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "lid_interlock",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true
+        },
+        {
+          "parameter": "power_supply_voltage",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 220
+        },
+        {
+          "parameter": "power_supply_frequency",
+          "requirement_type": "numeric_exact",
+          "operator": null,
+          "value": 50
+        }
+      ],
+      "quantity": 3
+    }
+  ]
+}

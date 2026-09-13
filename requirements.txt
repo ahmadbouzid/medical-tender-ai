@@ -1,0 +1,9 @@
+# Core extraction
+google-genai>=2.18
+pydantic>=2.13
+python-dotenv>=1.2
+
+# Web API
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.9
