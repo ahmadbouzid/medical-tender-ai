@@ -1,4 +1,11 @@
 .env
 .venv/
 __pycache__/
-tests 
+
+# Runtime artifacts of the extraction API
+data/uploads/
+data/extractions/
+
+# Frontend
+node_modules/
+dist/

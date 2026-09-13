@@ -1,0 +1,416 @@
+{
+  "tender": {
+    "reference": "AMREF_ET/25/09/2024-005",
+    "title": "SUPPLY AND DELIVERY OF MEDICAL EQUIPMENT ITEMS FOR AMREF HEALTH AFRICA IN ETHIOPIA"
+  },
+  "products": [
+    {
+      "product_name": "Delivery Bed (Imported)",
+      "technical_requirements": [
+        {
+          "parameter": "number_of_sections",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 2024.005160000000212000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+          },
+          {
+            "parameter": "number_of_sections",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 2
+          },
+          {
+            "parameter": "frame_material",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "epoxy coated tubular steel"
+          },
+          {
+            "parameter": "mattress_density",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 30.0
+          },
+          {
+            "parameter": "carrying_capacity",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 150.0
+          }
+        ],
+        "quantity": 16
+      },
+      {
+        "product_name": "Examination couch (Imported)",
+        "technical_requirements": [
+          {
+            "parameter": "number_of_sections",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 2
+          },
+          {
+            "parameter": "frame_material",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "epoxy coated tubular steel"
+          },
+          {
+            "parameter": "upholstery_density",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 30.0
+          },
+          {
+            "parameter": "carrying_capacity",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 150.0
+          }
+        ],
+        "quantity": 10
+      },
+      {
+        "product_name": "Examination light",
+        "technical_requirements": [
+          {
+            "parameter": "height",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 1.6
+          },
+          {
+            "parameter": "halogen_bulb_voltage",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 12.0
+          },
+          {
+            "parameter": "halogen_bulb_power",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 20.0
+          },
+          {
+            "parameter": "maximum_illumination",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 20000.0
+          },
+          {
+            "parameter": "colour_temperature",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 4000.0
+          },
+          {
+            "parameter": "power_supply_voltage",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 220.0
+          },
+          {
+            "parameter": "power_supply_frequency",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 50.0
+          },
+          {
+            "parameter": "power_consumption",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 25.0
+          }
+        ],
+        "quantity": 5
+      },
+      {
+        "product_name": "Automatic Blood Pressure Monitor (BP Apparatus)",
+        "technical_requirements": [
+          {
+            "parameter": "display_type",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "LCD Digital Display"
+          },
+          {
+            "parameter": "measuring_principle",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "Oscillometric method"
+          },
+          {
+            "parameter": "measuring_localization",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "Upper arm"
+          },
+          {
+            "parameter": "pressure_measurement_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "pressure_measurement_accuracy",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 3.0
+          },
+          {
+            "parameter": "systolic_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "diastolic_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "pulse_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "pulse_accuracy",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 5.0
+          },
+          {
+            "parameter": "measurement_time",
+            "requirement_type": "numeric_maximum",
+            "operator": "<=",
+            "value": null
+          }
+        ],
+        "quantity": 15
+      },
+      {
+        "product_name": "Normal Delivery Set (Kit)",
+        "technical_requirements": [
+          {
+            "parameter": "number_of_instruments",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 16
+          }
+        ],
+        "quantity": 10
+      },
+      {
+        "product_name": "Pinard fetoscope",
+        "technical_requirements": [
+          {
+            "parameter": "type",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "Monaural"
+          },
+          {
+            "parameter": "material",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "unbreakable plastic or aluminum"
+          },
+          {
+            "parameter": "earpiece_diameter",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 5.0
+          },
+          {
+            "parameter": "length",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 15.0
+          },
+          {
+            "parameter": "estimated_weight",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 0.04
+          },
+          {
+            "parameter": "estimated_volume",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 0.48
+          }
+        ],
+        "quantity": 16
+      },
+      {
+        "product_name": "Baby Scale",
+        "technical_requirements": [
+          {
+            "parameter": "capacity",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 20.0
+          },
+          {
+            "parameter": "division",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 10.0
+          },
+          {
+            "parameter": "battery_voltage",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 9.0
+          }
+        ],
+        "quantity": 16
+      },
+      {
+        "product_name": "Infant Radiant Warmer",
+        "technical_requirements": [
+          {
+            "parameter": "overhead_examination_light_power",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 80.0
+          },
+          {
+            "parameter": "preset_skin_temperature_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "preset_skin_temperature_increment",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 0.1
+          },
+          {
+            "parameter": "skin_temperature_monitoring_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "skin_temperature_monitoring_sensitivity",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 0.2
+          },
+          {
+            "parameter": "integrated_timer_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "power_requirement_voltage",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 220.0
+          },
+          {
+            "parameter": "power_requirement_frequency",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 50.0
+          },
+          {
+            "parameter": "power_consumption",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 800.0
+          },
+          {
+            "parameter": "material",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "Plastic-reinforced steel"
+          }
+        ],
+        "quantity": 3
+      },
+      {
+        "product_name": "Spectrophotometer",
+        "technical_requirements": [
+          {
+            "parameter": "type",
+            "requirement_type": "categorical",
+            "operator": null,
+            "value": "Fully Automated type"
+          },
+          {
+            "parameter": "wavelength_range",
+            "requirement_type": "numeric_range",
+            "operator": null,
+            "value": null
+          },
+          {
+            "parameter": "optical_bandwidth",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 5.0
+          },
+          {
+            "parameter": "wavelength_accuracy",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 1.0
+          },
+          {
+            "parameter": "voltage",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 220.0
+          },
+          {
+            "parameter": "frequency",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 50.0
+          }
+        ],
+        "quantity": 3
+      },
+      {
+        "product_name": "Haematocrit Centrifuge",
+        "technical_requirements": [
+          {
+            "parameter": "maximum_speed",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 12000.0
+          },
+          {
+            "parameter": "timer_duration",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 15.0
+          },
+          {
+            "parameter": "capillaries_capacity",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 200
+          },
+          {
+            "parameter": "power_requirement_voltage",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 220.0
+          },
+          {
+            "parameter": "power_requirement_frequency",
+            "requirement_type": "numeric_exact",
+            "operator": "=",
+            "value": 50.0
+          }
+        ],
+        "quantity": 3
+      }
+    ]
+  }
