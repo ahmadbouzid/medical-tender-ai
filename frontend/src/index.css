@@ -99,3 +99,24 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-ink-300);
 }
+
+/* Printed decision-support report: white page, keep status colours. */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body,
+  .app-backdrop {
+    background: #ffffff;
+  }
+
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .animate-rise {
+    animation: none;
+  }
+}

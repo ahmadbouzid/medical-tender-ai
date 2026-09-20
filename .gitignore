@@ -9,3 +9,6 @@ data/extractions/
 # Frontend
 node_modules/
 dist/
+
+# Generated database (rebuild with: python -m src.database.seed)
+data/*.db

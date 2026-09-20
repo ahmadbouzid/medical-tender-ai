@@ -27,6 +27,22 @@ Rules:
 - Never invent, calculate, estimate, concatenate, or transform
   numeric values.
 - Copy numeric values exactly as stated in the tender.
+- Return EVERY item listed in the tender, including items that state no
+  technical requirements (use an empty technical_requirements list).
+- Specifications written inside the product name are requirements too:
+  "Gant propre medium sans latex non poudré" requires glove_size medium,
+  latex_free true and powder_free true; "Compresse stérile 10*10" requires
+  sterile true and its dimensions.
+- Keep product_name exactly as written in the tender, in its original
+  language. Never translate product names.
+- Keep original_requirement exactly as written, in its original language.
+- Write categorical values in short, lowercase English, whatever the
+  tender's language: "adulte" -> "adult", "pédiatrique" -> "pediatric",
+  sizes as "small", "medium", "large".
+- For counts (plies, pieces, ways, lumens), put the number in value and use
+  unit null.
+- For two-dimensional sizes, "length" is the longer side and "width" the
+  shorter side.
 - Normalize parameter names to concise snake_case.
 - Return every explicitly stated technical requirement.
 - Do not omit requirements.
@@ -146,15 +162,55 @@ def get_client() -> genai.Client:
     return genai.Client()
 
 
+def build_prompt(
+    known_parameters: list[str] | None = None,
+    product_types: dict[str, list[str]] | None = None,
+) -> str:
+    """Add the catalog's vocabulary so extracted items line up with it."""
+
+    prompt = EXTRACTION_PROMPT
+
+    if known_parameters:
+        vocabulary = ", ".join(sorted(set(known_parameters)))
+        prompt += f"""
+Known parameter names:
+
+When a requirement describes one of these characteristics, use this exact
+parameter name instead of inventing a new one: {vocabulary}.
+"""
+
+    if product_types:
+        # Catalog product names teach the model brand names and misspellings.
+        types = "\n".join(
+            f"- {name}" + (f' (e.g. {", ".join(repr(e) for e in examples[:3])})' if examples else "")
+            for name, examples in sorted(product_types.items())
+        )
+        prompt += f"""
+Product types:
+
+Set product_type for every item to exactly one of the types below, but only
+if the item truly is that kind of product; synonyms, brand names and
+misspellings count (for example "lunette à oxygène" is a nasal oxygen cannula).
+Otherwise set product_type to "other".
+{types}
+"""
+
+    return prompt
+
+
 def extract_tender(
     pdf_path: str,
     model: str = DEFAULT_MODEL,
     client: genai.Client | None = None,
+    known_parameters: list[str] | None = None,
+    product_types: dict[str, list[str]] | None = None,
 ) -> tuple[TenderExtraction, str]:
     """Extract products and technical requirements from a tender PDF.
 
     Returns the validated extraction together with the raw model output,
     so callers can persist the unvalidated text for debugging.
+    known_parameters and product_types (type -> example catalog names) are
+    catalog vocabulary the model should reuse.
     """
 
     client = client or get_client()
@@ -172,7 +228,7 @@ def extract_tender(
             },
             {
                 "type": "text",
-                "text": EXTRACTION_PROMPT
+                "text": build_prompt(known_parameters, product_types)
             }
         ],
 

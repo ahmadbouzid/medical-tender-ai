@@ -1,0 +1,1147 @@
+{
+  "_about": "Hand-verified seed transcribed from BM Médicale bids. Money is written as in the documents (dinars with 3 decimals). For two-dimensional sizes, length is the longer side. Compared values (product_type, text attributes) are canonical English.",
+  "products": [
+    {
+      "key": "changzhou-transfuseur-sang-standard",
+      "designation": "Transfuseur du sang stand",
+      "category": "infusion_transfusion",
+      "product_type": "blood transfusion set",
+      "brand": "CHANGZHOU",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": []
+    },
+    {
+      "key": "sofap-robinet-3-voies",
+      "designation": "Robinet à 3 voies",
+      "category": "infusion_transfusion",
+      "product_type": "three-way stopcock",
+      "brand": "SOFAP",
+      "manufacturer_reference": "R0B3",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "number_of_ways",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "key": "global-medikit-aiguille-rachianesthesie-g25-90mm",
+      "designation": "Aiguille rachis anesthésie G25 réf 90mm",
+      "category": "anesthesia",
+      "product_type": "spinal anesthesia needle",
+      "brand": "GLOBAL MEDIKIT",
+      "manufacturer_reference": "603025GP",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "needle_gauge",
+          "value": 25,
+          "unit": "G"
+        },
+        {
+          "name": "needle_length",
+          "value": 90,
+          "unit": "mm"
+        }
+      ],
+      "review_notes": [
+        "Origin conflict: the technical table (p.15) says CHINE, the sample receipt (annex 5, p.39) says INDE.",
+        "Reference 603025GP appears only in the sample receipt."
+      ]
+    },
+    {
+      "key": "alleva-pleurevac-2l",
+      "designation": "Pleurevvac 2l",
+      "category": "drainage",
+      "product_type": "chest drainage system",
+      "brand": "ALLEVA MEDICAL",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "volume",
+          "value": 2,
+          "unit": "L"
+        }
+      ]
+    },
+    {
+      "key": "sritrang-gant-propre-medium-bte100",
+      "designation": "Gant propre medium bte 100",
+      "category": "gloves",
+      "product_type": "examination gloves",
+      "brand": "SRITRANG",
+      "origin_country": "TH",
+      "packaging_unit": "box",
+      "units_per_package": 100,
+      "attributes": [
+        {
+          "name": "glove_size",
+          "value": "medium"
+        },
+        {
+          "name": "sterile",
+          "value": false
+        }
+      ]
+    },
+    {
+      "key": "genial-thermometre-medical-electrique",
+      "designation": "Thermomètre médical électrique",
+      "category": "diagnostics",
+      "product_type": "medical thermometer",
+      "brand": "GENIAL",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": []
+    },
+    {
+      "key": "changzhou-lunette-o2-adulte",
+      "designation": "Lunette d'O2 adulte",
+      "category": "oxygen_therapy",
+      "product_type": "nasal oxygen cannula",
+      "brand": "CHANGZHOU",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "patient_population",
+          "value": "adult"
+        }
+      ]
+    },
+    {
+      "key": "changzhou-masque-o2-nebuliseur-adulte",
+      "designation": "Masque d'O2 avec nébuliseur adulte",
+      "category": "oxygen_therapy",
+      "product_type": "oxygen mask with nebulizer",
+      "brand": "CHANGZHOU",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "patient_population",
+          "value": "adult"
+        },
+        {
+          "name": "with_nebulizer",
+          "value": true
+        }
+      ]
+    },
+    {
+      "key": "mega-compresse-non-sterile-10x10-bte100",
+      "designation": "Compresse propre ( non stérile ) 10*10 bte 100",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "box",
+      "units_per_package": 100,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": false
+        },
+        {
+          "name": "length",
+          "value": 10
+        },
+        {
+          "name": "width",
+          "value": 10
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-non-sterile-8x4-stomato-bte200",
+      "designation": "Compress propre (non stérile ) 8*4 pour stomato bte 200",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "box",
+      "units_per_package": 200,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": false
+        },
+        {
+          "name": "length",
+          "value": 8
+        },
+        {
+          "name": "width",
+          "value": 4
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-non-sterile-7-5x7-5-bte100",
+      "designation": "Compresse propre ( non stérile ) 7.5*7.5 bte 100",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "box",
+      "units_per_package": 100,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": false
+        },
+        {
+          "name": "length",
+          "value": 7.5
+        },
+        {
+          "name": "width",
+          "value": 7.5
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-non-sterile-8x7-bte100",
+      "designation": "Compresse propre ( non stérile )8*7 bte 100",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "box",
+      "units_per_package": 100,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": false
+        },
+        {
+          "name": "length",
+          "value": 8
+        },
+        {
+          "name": "width",
+          "value": 7
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-laparotomie-sterile-40x50-6plis-double-emballage",
+      "designation": "Compresse laparatomique stérile 40*50 cm 6 plis double emballage",
+      "category": "dressings",
+      "product_type": "laparotomy sponge",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true
+        },
+        {
+          "name": "length",
+          "value": 50,
+          "unit": "cm"
+        },
+        {
+          "name": "width",
+          "value": 40,
+          "unit": "cm"
+        },
+        {
+          "name": "ply_count",
+          "value": 6
+        }
+      ],
+      "review_notes": [
+        "Package size is not stated ('double emballage'); price 13.700 HT may be per pack, not per compress."
+      ]
+    },
+    {
+      "key": "mega-compresse-laparotomie-sterile-40x50-6plis-sachet5",
+      "designation": "Compresse laparatomique stérile 40*50 cm 6 plis de 5 compresse",
+      "category": "dressings",
+      "product_type": "laparotomy sponge",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "bag",
+      "units_per_package": 5,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true
+        },
+        {
+          "name": "length",
+          "value": 50,
+          "unit": "cm"
+        },
+        {
+          "name": "width",
+          "value": 40,
+          "unit": "cm"
+        },
+        {
+          "name": "ply_count",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "key": "mega-bande-gaze-7x4m",
+      "designation": "Bonde à gaz 7*4 m",
+      "category": "dressings",
+      "product_type": "gauze bandage",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [],
+      "review_notes": [
+        "Dimensions '7*4 m' are ambiguous (7 cm x 4 m?) and were not parsed."
+      ]
+    },
+    {
+      "key": "mega-bande-gaze-10x4",
+      "designation": "Bonde à gaz 10*4",
+      "category": "dressings",
+      "product_type": "gauze bandage",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [],
+      "review_notes": [
+        "Dimensions '10*4' have no units and were not parsed."
+      ]
+    },
+    {
+      "key": "mega-compresse-sterile-8x7-12plis-sachet5",
+      "designation": "Compresse stérile 8*7 /12 plis sachet de 5 compresse",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "bag",
+      "units_per_package": 5,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true
+        },
+        {
+          "name": "length",
+          "value": 8
+        },
+        {
+          "name": "width",
+          "value": 7
+        },
+        {
+          "name": "ply_count",
+          "value": 12
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-sterile-7-5x7-5-12plis-sachet10",
+      "designation": "Compresse stérile 7.5*7.5 /12 plis sachet de 10 compresse",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "bag",
+      "units_per_package": 10,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true
+        },
+        {
+          "name": "length",
+          "value": 7.5
+        },
+        {
+          "name": "width",
+          "value": 7.5
+        },
+        {
+          "name": "ply_count",
+          "value": 12
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-sterile-10x10-12plis-sachet10",
+      "designation": "Compresse stérile 10*10 /12 plis sachet de 10 compresse",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "bag",
+      "units_per_package": 10,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true
+        },
+        {
+          "name": "length",
+          "value": 10
+        },
+        {
+          "name": "width",
+          "value": 10
+        },
+        {
+          "name": "ply_count",
+          "value": 12
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-compresse-sterile-10x10-12plis-sachet5",
+      "designation": "Compresse stérile 10*10 /12 plis sachet de 5 compresse",
+      "category": "dressings",
+      "product_type": "gauze compress",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "bag",
+      "units_per_package": 5,
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true
+        },
+        {
+          "name": "length",
+          "value": 10
+        },
+        {
+          "name": "width",
+          "value": 10
+        },
+        {
+          "name": "ply_count",
+          "value": 12
+        }
+      ],
+      "review_notes": [
+        "Dimensions have no unit in the document (almost certainly cm)."
+      ]
+    },
+    {
+      "key": "mega-megafix-5m",
+      "designation": "Megafix 5m*5m",
+      "category": "dressings",
+      "product_type": "adhesive fixation dressing",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "value": 5,
+          "unit": "m"
+        }
+      ],
+      "review_notes": [
+        "Width written '5m' is almost certainly 5 cm; not parsed."
+      ]
+    },
+    {
+      "key": "mega-sparadrap-perfore-5mx18cm",
+      "designation": "Sparadrap perforée 5m*18cm",
+      "category": "dressings",
+      "product_type": "adhesive tape",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "value": 5,
+          "unit": "m"
+        },
+        {
+          "name": "width",
+          "value": 18,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "key": "mega-sparadrap-simple-neoplast-5mx5cm",
+      "designation": "Sparadrap simple ( sparadrap universel neoplast ) 5m*5cm",
+      "category": "dressings",
+      "product_type": "adhesive tape",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "value": 5,
+          "unit": "m"
+        },
+        {
+          "name": "width",
+          "value": 5,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "key": "mega-bande-crepe-velpeau-4mx20cm",
+      "designation": "Bonde crêpe (velpeau) 4m*20cm",
+      "category": "dressings",
+      "product_type": "crepe bandage",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "value": 4,
+          "unit": "m"
+        },
+        {
+          "name": "width",
+          "value": 20,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "key": "mega-bande-crepe-velpeau-3mx15cm",
+      "designation": "Bonde crêpe (velpeau) 3m*15cm",
+      "category": "dressings",
+      "product_type": "crepe bandage",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "value": 3,
+          "unit": "m"
+        },
+        {
+          "name": "width",
+          "value": 15,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "key": "mega-bande-crepe-velpeau-3mx10cm",
+      "designation": "Bonde crêpe (velpeau) 3m*10cm",
+      "category": "dressings",
+      "product_type": "crepe bandage",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "value": 3,
+          "unit": "m"
+        },
+        {
+          "name": "width",
+          "value": 10,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "key": "mega-kit-branchement-debranchement-hemodialyse",
+      "designation": "KIT DE BRANCHEMENT ET DEBRANCHEMENT",
+      "category": "hemodialysis",
+      "product_type": "hemodialysis connection kit",
+      "brand": "MEGA",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "description": "Kit de branchement stérile : champ absorbant min. 50x60 cm, 1 paire de gants taille M, 3 compresses tissées 12 plis 5x5 cm, 2 compresses tissées 12 plis 7.5x7.5 cm, 4 bandelettes de sparadrap transparentes hypoallergéniques. Kit de débranchement stérile : 1 paire de gants taille M, 4 compresses 5x5 cm, 3 compresses 7.5x7.5 cm, 4 bandelettes de sparadrap.",
+      "attributes": [
+        {
+          "name": "sterile",
+          "value": true,
+          "source": "tender_spec"
+        },
+        {
+          "name": "glove_size",
+          "value": "medium",
+          "source": "tender_spec"
+        }
+      ]
+    },
+    {
+      "key": "hemoclav-jugulaire-bilumiere-15cm-10fr",
+      "designation": "HEMOCLAV JUGULAIRE",
+      "category": "hemodialysis",
+      "product_type": "hemodialysis catheter",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "lumen_count",
+          "value": 2,
+          "source": "tender_spec"
+        },
+        {
+          "name": "catheter_length",
+          "value": 15,
+          "unit": "cm",
+          "source": "tender_spec"
+        },
+        {
+          "name": "catheter_diameter",
+          "value": 10,
+          "unit": "Fr",
+          "source": "tender_spec"
+        },
+        {
+          "name": "guidewire_length",
+          "value": 60,
+          "unit": "cm",
+          "source": "tender_spec"
+        },
+        {
+          "name": "guidewire_outer_diameter",
+          "value": 0.035,
+          "source": "tender_spec"
+        },
+        {
+          "name": "guidewire_tip_shape",
+          "value": "J",
+          "source": "tender_spec"
+        }
+      ],
+      "review_notes": [
+        "No brand is stated in the bid, only the origin.",
+        "Guidewire OD 0.035 has no unit (conventionally inches)."
+      ]
+    },
+    {
+      "key": "soludial-concentre-acide-1-5",
+      "designation": "CONCENTRE D'ACIDE cc1.5%",
+      "category": "hemodialysis",
+      "product_type": "acid dialysis concentrate",
+      "brand": "SOLUDIAL",
+      "origin_country": "TN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "concentration",
+          "value": 1.5,
+          "unit": "mmol/l",
+          "source": "tender_spec"
+        }
+      ],
+      "review_notes": [
+        "The name says 1.5% but the specification says 1.5 mmol/l."
+      ]
+    },
+    {
+      "key": "soludial-citrosteril-5l",
+      "designation": "CITROSTERILE SOLUTION DESINFECTANTE",
+      "category": "hemodialysis",
+      "product_type": "dialysis machine disinfectant",
+      "brand": "SOLUDIAL",
+      "origin_country": "TN",
+      "packaging_unit": "can",
+      "attributes": [
+        {
+          "name": "container_volume",
+          "value": 5,
+          "unit": "L",
+          "source": "tender_spec"
+        }
+      ]
+    },
+    {
+      "key": "guangdong-desilet-femoral-hemodialyse",
+      "designation": "DESILET FEMORAL",
+      "category": "hemodialysis",
+      "product_type": "hemodialysis catheter",
+      "brand": "GUANGDONG",
+      "origin_country": "CN",
+      "packaging_unit": "unit",
+      "units_per_package": 1,
+      "attributes": [
+        {
+          "name": "length",
+          "min": 18,
+          "max": 20,
+          "unit": "cm",
+          "source": "tender_spec"
+        },
+        {
+          "name": "diameter",
+          "min": 7,
+          "max": 10,
+          "unit": "Fr",
+          "source": "tender_spec"
+        }
+      ]
+    }
+  ],
+  "tenders": [
+    {
+      "key": "hr-ben-guerdane-02-2026",
+      "buyer": {
+        "name": "Hôpital Régional de Ben Guerdane",
+        "city": "Ben Guerdane"
+      },
+      "reference": "02/2026",
+      "title": "اقتناء المستلزمات الطبية لقسم الصيدلية بالمستشفى الجهوي ببنقردان لسنة 2026",
+      "submission_deadline": "2025-12-13T09:00",
+      "provisional_guarantee": "2500.000",
+      "source_document": "pharmacie 2026 (2).pdf",
+      "offer": {
+        "bidder": "BM MEDICALE",
+        "signed_on": "2025-12-01",
+        "declared_total_ttc": "263442.820",
+        "lines": [
+          {
+            "item_number": 17,
+            "designation": "Transfuseur du sang stand",
+            "unit": "UNITE",
+            "quantity": 180,
+            "product": "changzhou-transfuseur-sang-standard",
+            "unit_price_ht": "1.200",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "1.284",
+            "declared_line_total_ttc": "231.120",
+            "source_page": 29
+          },
+          {
+            "item_number": 20,
+            "designation": "Robinet à 3 voies",
+            "unit": "UNITE",
+            "quantity": 300,
+            "product": "sofap-robinet-3-voies",
+            "unit_price_ht": "1.000",
+            "vat_rate": 19,
+            "declared_unit_price_ttc": "1.190",
+            "declared_line_total_ttc": "357.000",
+            "source_page": 30
+          },
+          {
+            "item_number": 22,
+            "designation": "Aiguille rachis anesthésie G25 réf 90mm",
+            "unit": "UNITE",
+            "quantity": 500,
+            "product": "global-medikit-aiguille-rachianesthesie-g25-90mm",
+            "unit_price_ht": "7.500",
+            "vat_rate": 19,
+            "declared_unit_price_ttc": "8.925",
+            "declared_line_total_ttc": "4462.500",
+            "source_page": 30
+          },
+          {
+            "item_number": 38,
+            "designation": "Pleurevvac 2l",
+            "unit": "UNITE",
+            "quantity": 20,
+            "product": "alleva-pleurevac-2l",
+            "unit_price_ht": "155.000",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "165.850",
+            "declared_line_total_ttc": "3317.000",
+            "source_page": 30
+          },
+          {
+            "item_number": 69,
+            "designation": "Gant propre medium bte 100",
+            "unit": "UNITE",
+            "quantity": 500,
+            "product": "sritrang-gant-propre-medium-bte100",
+            "unit_price_ht": "12.000",
+            "vat_rate": 19,
+            "declared_unit_price_ttc": "14.280",
+            "declared_line_total_ttc": "7140.000",
+            "source_page": 31
+          },
+          {
+            "item_number": 74,
+            "designation": "Thermomètre médical électrique",
+            "unit": "UNITE",
+            "quantity": 1500,
+            "product": "genial-thermometre-medical-electrique",
+            "unit_price_ht": "5.000",
+            "vat_rate": 19,
+            "declared_unit_price_ttc": "5.950",
+            "declared_line_total_ttc": "8925.000",
+            "source_page": 31
+          },
+          {
+            "item_number": 97,
+            "designation": "Lunette d'O2 adulte",
+            "unit": "UNITE",
+            "quantity": 2000,
+            "product": "changzhou-lunette-o2-adulte",
+            "unit_price_ht": "1.000",
+            "vat_rate": 0,
+            "declared_unit_price_ttc": "1.000",
+            "declared_line_total_ttc": "2000.000",
+            "source_page": 32,
+            "review_notes": [
+              "VAT 0% while the similar oxygen mask (item 98) is at 7%: confirm."
+            ]
+          },
+          {
+            "item_number": 98,
+            "designation": "Masque d'O2 avec nébuliseur adulte",
+            "unit": "UNITE",
+            "quantity": 3000,
+            "product": "changzhou-masque-o2-nebuliseur-adulte",
+            "unit_price_ht": "1.600",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "1.712",
+            "declared_line_total_ttc": "5136.000",
+            "source_page": 32
+          },
+          {
+            "item_number": 162,
+            "designation": "Compresse propre ( non stérile ) 10*10 bte 100",
+            "unit": "UNITE",
+            "quantity": 1000,
+            "product": "mega-compresse-non-sterile-10x10-bte100",
+            "unit_price_ht": "14.800",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "15.836",
+            "declared_line_total_ttc": "15836.000",
+            "source_page": 34
+          },
+          {
+            "item_number": 163,
+            "designation": "Compress propre (non stérile ) 8*4 pour stomato bte 200",
+            "unit": "UNITE",
+            "quantity": 300,
+            "product": "mega-compresse-non-sterile-8x4-stomato-bte200",
+            "unit_price_ht": "10.700",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "11.449",
+            "declared_line_total_ttc": "3434.700",
+            "source_page": 34
+          },
+          {
+            "item_number": 164,
+            "designation": "Compresse propre ( non stérile ) 7.5*7.5 bte 100",
+            "unit": "UNITE",
+            "quantity": 400,
+            "product": "mega-compresse-non-sterile-7-5x7-5-bte100",
+            "unit_price_ht": "11.900",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "12.733",
+            "declared_line_total_ttc": "5093.200",
+            "source_page": 34
+          },
+          {
+            "item_number": 165,
+            "designation": "Compresse propre ( non stérile )8*7 bte 100",
+            "unit": "UNITE",
+            "quantity": 300,
+            "product": "mega-compresse-non-sterile-8x7-bte100",
+            "unit_price_ht": "11.000",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "11.770",
+            "declared_line_total_ttc": "3531.000",
+            "source_page": 34
+          },
+          {
+            "item_number": 166,
+            "designation": "Compresse laparatomique stérile 40*50 cm 6 plis double emballage",
+            "unit": "UNITE",
+            "quantity": 6000,
+            "product": "mega-compresse-laparotomie-sterile-40x50-6plis-double-emballage",
+            "unit_price_ht": "13.700",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "14.659",
+            "declared_line_total_ttc": "87954.000",
+            "source_page": 34
+          },
+          {
+            "item_number": 167,
+            "designation": "Compresse laparatomique stérile 40*50 cm 6 plis de 5 compresse",
+            "unit": "UNITE",
+            "quantity": 3000,
+            "product": "mega-compresse-laparotomie-sterile-40x50-6plis-sachet5",
+            "unit_price_ht": "12.300",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "13.161",
+            "declared_line_total_ttc": "39483.000",
+            "source_page": 34
+          },
+          {
+            "item_number": 207,
+            "designation": "Bonde à gaz 7*4 m",
+            "unit": "UNITE",
+            "quantity": 6000,
+            "product": "mega-bande-gaze-7x4m",
+            "unit_price_ht": "0.800",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "0.856",
+            "declared_line_total_ttc": "5136.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 208,
+            "designation": "Bonde à gaz 10*4",
+            "unit": "UNITE",
+            "quantity": 4500,
+            "product": "mega-bande-gaze-10x4",
+            "unit_price_ht": "1.050",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "1.124",
+            "declared_line_total_ttc": "5058.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 209,
+            "designation": "Compresse stérile 8*7 /12 plis sachet de 5 compresse",
+            "unit": "UNITE",
+            "quantity": 25000,
+            "product": "mega-compresse-sterile-8x7-12plis-sachet5",
+            "unit_price_ht": "0.640",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "0.685",
+            "declared_line_total_ttc": "17125.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 210,
+            "designation": "Compresse stérile 7.5*7.5 /12 plis sachet de 10 compresse",
+            "unit": "UNITE",
+            "quantity": 10000,
+            "product": "mega-compresse-sterile-7-5x7-5-12plis-sachet10",
+            "unit_price_ht": "0.500",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "0.535",
+            "declared_line_total_ttc": "5350.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 211,
+            "designation": "Compresse stérile 10*10 /12 plis sachet de 10 compresse",
+            "unit": "UNITE",
+            "quantity": 7000,
+            "product": "mega-compresse-sterile-10x10-12plis-sachet10",
+            "unit_price_ht": "2.180",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "2.333",
+            "declared_line_total_ttc": "16331.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 212,
+            "designation": "Compresse stérile 10*10 /12 plis sachet de 5 compresse",
+            "unit": "UNITE",
+            "quantity": 5000,
+            "product": "mega-compresse-sterile-10x10-12plis-sachet5",
+            "unit_price_ht": "1.170",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "1.252",
+            "declared_line_total_ttc": "6260.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 215,
+            "designation": "Megafix 5m*5m",
+            "unit": "UNITE",
+            "quantity": 500,
+            "product": "mega-megafix-5m",
+            "unit_price_ht": "3.500",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "3.745",
+            "declared_line_total_ttc": "1872.500",
+            "source_page": 36
+          },
+          {
+            "item_number": 216,
+            "designation": "Sparadrap perforée 5m*18cm",
+            "unit": "UNITE",
+            "quantity": 500,
+            "product": "mega-sparadrap-perfore-5mx18cm",
+            "unit_price_ht": "13.600",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "14.552",
+            "declared_line_total_ttc": "7276.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 217,
+            "designation": "Sparadrap simple ( sparadrap universel neoplast ) 5m*5cm",
+            "unit": "UNITE",
+            "quantity": 200,
+            "product": "mega-sparadrap-simple-neoplast-5mx5cm",
+            "unit_price_ht": "5.800",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "6.206",
+            "declared_line_total_ttc": "1241.200",
+            "source_page": 36
+          },
+          {
+            "item_number": 218,
+            "designation": "Bonde crêpe (velpeau) 4m*20cm",
+            "unit": "UNITE",
+            "quantity": 1000,
+            "product": "mega-bande-crepe-velpeau-4mx20cm",
+            "unit_price_ht": "4.900",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "5.243",
+            "declared_line_total_ttc": "5243.000",
+            "source_page": 36
+          },
+          {
+            "item_number": 219,
+            "designation": "Bonde crêpe (velpeau) 3m*15cm",
+            "unit": "UNITE",
+            "quantity": 1200,
+            "product": "mega-bande-crepe-velpeau-3mx15cm",
+            "unit_price_ht": "2.900",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "3.103",
+            "declared_line_total_ttc": "3723.600",
+            "source_page": 36
+          },
+          {
+            "item_number": 220,
+            "designation": "Bonde crêpe (velpeau) 3m*10cm",
+            "unit": "UNITE",
+            "quantity": 1000,
+            "product": "mega-bande-crepe-velpeau-3mx10cm",
+            "unit_price_ht": "1.800",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "1.926",
+            "declared_line_total_ttc": "1926.000",
+            "source_page": 36
+          }
+        ]
+      }
+    },
+    {
+      "key": "hr-zaghouan-02-2026",
+      "buyer": {
+        "name": "Hôpital Régional de Zaghouan",
+        "city": "Zaghouan"
+      },
+      "reference": "02/2026",
+      "title": "التزود باللوازم الصيدلية لمرضى تصفية الدم",
+      "submission_deadline": "2025-12-18T10:00",
+      "provisional_guarantee": "3500.000",
+      "source_document": "CCATP-2-2026.pdf",
+      "offer": {
+        "bidder": "BM MEDICALE",
+        "signed_on": "2025-12-15",
+        "declared_total_ht": "123190.000",
+        "declared_total_vat": "1420.500",
+        "declared_total_ttc": "124610.500",
+        "lines": [
+          {
+            "item_number": 1,
+            "designation": "KIT DE BRANCHEMENT ET DEBRANCHEMENT",
+            "unit": "UNITE",
+            "quantity": 6000,
+            "product": "mega-kit-branchement-debranchement-hemodialyse",
+            "unit_price_ht": "2.500",
+            "vat_rate": 7,
+            "declared_unit_price_ttc": "2.675",
+            "declared_line_total_ttc": "16050.000",
+            "source_page": 31
+          },
+          {
+            "item_number": 2,
+            "designation": "HEMOCLAV JUGULAIRE",
+            "unit": "UNITE",
+            "quantity": 60,
+            "product": "hemoclav-jugulaire-bilumiere-15cm-10fr",
+            "unit_price_ht": "64.000",
+            "vat_rate": 0,
+            "declared_unit_price_ttc": "64.000",
+            "declared_line_total_ttc": "3840.000",
+            "source_page": 31
+          },
+          {
+            "item_number": 3,
+            "designation": "CONCENTRE D'ACIDE cc1.5%",
+            "unit": "UNITE",
+            "quantity": 3000,
+            "product": "soludial-concentre-acide-1-5",
+            "unit_price_ht": "22.800",
+            "vat_rate": 0,
+            "declared_unit_price_ttc": "22.800",
+            "declared_line_total_ttc": "68400.000",
+            "source_page": 31
+          },
+          {
+            "item_number": 8,
+            "designation": "CITROSTERILE SOLUTION DESINFECTANTE",
+            "unit": "Bidon de 5 L",
+            "quantity": 30,
+            "product": "soludial-citrosteril-5l",
+            "unit_price_ht": "65.000",
+            "vat_rate": 19,
+            "declared_unit_price_ttc": "77.350",
+            "declared_line_total_ttc": "2320.500",
+            "source_page": 32
+          },
+          {
+            "item_number": 11,
+            "designation": "DESILET FEMORAL",
+            "unit": "UNITE",
+            "quantity": 1000,
+            "product": "guangdong-desilet-femoral-hemodialyse",
+            "unit_price_ht": "34.000",
+            "vat_rate": 0,
+            "declared_unit_price_ttc": "34.000",
+            "declared_line_total_ttc": "34000.000",
+            "source_page": 32
+          }
+        ]
+      }
+    }
+  ]
+}

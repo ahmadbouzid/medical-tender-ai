@@ -1,0 +1,426 @@
+{
+  "tender": {
+    "title": "التزود باللوازم الصيدلية لمرضى تصفية الدم — Hôpital Régional de Zaghouan",
+    "reference": "02/2026"
+  },
+  "products": [
+    {
+      "product_name": "KIT DE BRANCHEMENT ET DEBRANCHEMENT",
+      "product_type": "hemodialysis connection kit",
+      "quantity": 6000,
+      "technical_requirements": [
+        {
+          "parameter": "sterile",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Le kit de branchement doit être stérile"
+        },
+        {
+          "parameter": "absorbent_drape_length",
+          "requirement_type": "numeric_minimum",
+          "operator": ">=",
+          "value": 50,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "Un champ absorbant de dimension minimum 50cm*60cm"
+        },
+        {
+          "parameter": "absorbent_drape_width",
+          "requirement_type": "numeric_minimum",
+          "operator": ">=",
+          "value": 60,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "Un champ absorbant de dimension minimum 50cm*60cm"
+        },
+        {
+          "parameter": "glove_size",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "medium",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "01 paire de gants Taille M"
+        },
+        {
+          "parameter": "compress_ply_count",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 12,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "compresses tissées absorbantes avec des mailles serrées 12 plis"
+        }
+      ]
+    },
+    {
+      "product_name": "HEMOCLAV JUGULAIRE",
+      "product_type": "hemodialysis catheter",
+      "quantity": 60,
+      "technical_requirements": [
+        {
+          "parameter": "lumen_count",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 2,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Bilumière"
+        },
+        {
+          "parameter": "catheter_length",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 15,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "long :15cm"
+        },
+        {
+          "parameter": "catheter_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 10,
+          "min_value": null,
+          "max_value": null,
+          "unit": "Fr",
+          "original_requirement": "diam : 10 FR"
+        },
+        {
+          "parameter": "guidewire_length",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 60,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "Avec guide en forme J long :60cm"
+        },
+        {
+          "parameter": "guidewire_outer_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 0.035,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "OD : 0.035"
+        },
+        {
+          "parameter": "guidewire_tip_shape",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "J",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Avec guide en forme J"
+        }
+      ]
+    },
+    {
+      "product_name": "CONCENTRE D'ACIDE cc1.5%",
+      "product_type": "acid dialysis concentrate",
+      "quantity": 3000,
+      "technical_requirements": [
+        {
+          "parameter": "concentration",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 1.5,
+          "min_value": null,
+          "max_value": null,
+          "unit": "mmol/l",
+          "original_requirement": "Concentration 1.5mmol/l"
+        }
+      ]
+    },
+    {
+      "product_name": "CHAMPS ADHESIF FENESTRE",
+      "product_type": "other",
+      "quantity": 1000,
+      "technical_requirements": [
+        {
+          "parameter": "length",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 50,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "50cm/60cm"
+        },
+        {
+          "parameter": "width",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 60,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "50cm/60cm"
+        },
+        {
+          "parameter": "fenestration_diameter",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 12,
+          "min_value": null,
+          "max_value": null,
+          "unit": "cm",
+          "original_requirement": "Trou diamètre 12cm"
+        }
+      ]
+    },
+    {
+      "product_name": "KIT COMPLET D'HEMODIALYSE",
+      "product_type": "other",
+      "quantity": 6000,
+      "technical_requirements": [
+        {
+          "parameter": "filter_surface_area",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 1.6,
+          "min_value": null,
+          "max_value": null,
+          "unit": "m2",
+          "original_requirement": "Filtre capillaire possédant une surface de 1.6 m2"
+        },
+        {
+          "parameter": "flux_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "High flux",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "High flux"
+        },
+        {
+          "parameter": "ultrafiltration_coefficient",
+          "requirement_type": "numeric_minimum",
+          "operator": ">=",
+          "value": 10,
+          "min_value": null,
+          "max_value": null,
+          "unit": "ml/h.mm.kg",
+          "original_requirement": ">10 ml/h.mm.kg Coefficient d'ultrafiltration"
+        },
+        {
+          "parameter": "arterial_needle_gauge",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 16,
+          "min_value": null,
+          "max_value": null,
+          "unit": "G",
+          "original_requirement": "Aiguille artérielle G 16"
+        },
+        {
+          "parameter": "venous_needle_gauge",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 16,
+          "min_value": null,
+          "max_value": null,
+          "unit": "G",
+          "original_requirement": "Aiguille veineuse G 16"
+        }
+      ]
+    },
+    {
+      "product_name": "CLEAN CART A",
+      "product_type": "other",
+      "quantity": 1500,
+      "technical_requirements": [
+        {
+          "parameter": "compatible_machine",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Gambro AK 98",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Pour désinfection et détartrage des générateurs Gambro AK 98"
+        }
+      ]
+    },
+    {
+      "product_name": "CLEAN CART C",
+      "product_type": "other",
+      "quantity": 3000,
+      "technical_requirements": [
+        {
+          "parameter": "compatible_machine",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Gambro AK 98",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Pour désinfection et détartrage des générateurs Gambro AK 98"
+        }
+      ]
+    },
+    {
+      "product_name": "CITROSTERILE SOLUTION DESINFECTANTE",
+      "product_type": "dialysis machine disinfectant",
+      "quantity": 30,
+      "technical_requirements": [
+        {
+          "parameter": "container_volume",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 5,
+          "min_value": null,
+          "max_value": null,
+          "unit": "L",
+          "original_requirement": "Bidon de 5 L"
+        },
+        {
+          "parameter": "product_type",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "Solution désinfectante",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Solution désinfectante"
+        }
+      ]
+    },
+    {
+      "product_name": "ULTRA FILTRE POUR GENERATEUR GAMBRO",
+      "product_type": "other",
+      "quantity": 25,
+      "technical_requirements": [
+        {
+          "parameter": "compatible_machine",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "GAMBRO 98",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Adaptable sur la machine GAMBRO 98"
+        }
+      ]
+    },
+    {
+      "product_name": "ULTRA FILTRE POUR GENERATEUR FRESINUS",
+      "product_type": "other",
+      "quantity": 20,
+      "technical_requirements": [
+        {
+          "parameter": "compatible_machine",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "FRESINUS 4008S",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Adaptable sur la machine FRESINUS 4008S"
+        }
+      ]
+    },
+    {
+      "product_name": "DESILET FEMORAL",
+      "product_type": "hemodialysis catheter",
+      "quantity": 1000,
+      "technical_requirements": [
+        {
+          "parameter": "length",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 18,
+          "max_value": 20,
+          "unit": "cm",
+          "original_requirement": "Longueur 18cm à 20 cm"
+        },
+        {
+          "parameter": "diameter",
+          "requirement_type": "numeric_range",
+          "operator": null,
+          "value": null,
+          "min_value": 7,
+          "max_value": 10,
+          "unit": "Fr",
+          "original_requirement": "Fr : 7 à 10 F"
+        },
+        {
+          "parameter": "includes_guidewire",
+          "requirement_type": "boolean",
+          "operator": null,
+          "value": true,
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "guide + cathter faciles à mettre en place"
+        }
+      ]
+    },
+    {
+      "product_name": "CARTOUCHE BICARBONATE GAMBRO",
+      "product_type": "other",
+      "quantity": 3000,
+      "technical_requirements": [
+        {
+          "parameter": "weight",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 720,
+          "min_value": null,
+          "max_value": null,
+          "unit": "g",
+          "original_requirement": "720 g Adaptable sur la machine GAMBRO AK 98"
+        }
+      ]
+    },
+    {
+      "product_name": "CARTOUCHE BICARBONATE FRESINUS",
+      "product_type": "other",
+      "quantity": 1500,
+      "technical_requirements": [
+        {
+          "parameter": "weight",
+          "requirement_type": "numeric_exact",
+          "operator": "=",
+          "value": 720,
+          "min_value": null,
+          "max_value": null,
+          "unit": "g",
+          "original_requirement": "720 g Adaptable sur la machine FRESINUS 4008S"
+        }
+      ]
+    },
+    {
+      "product_name": "PANSEMENT HEMOSTATIQUE",
+      "product_type": "other",
+      "quantity": 1500,
+      "technical_requirements": [
+        {
+          "parameter": "application",
+          "requirement_type": "categorical",
+          "operator": null,
+          "value": "compression de la fistule artério-veineuse",
+          "min_value": null,
+          "max_value": null,
+          "unit": null,
+          "original_requirement": "Pansement hémostatique pour la compression de la fistule artério-veineuse."
+        }
+      ]
+    }
+  ]
+}

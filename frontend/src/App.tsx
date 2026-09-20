@@ -3,7 +3,7 @@ import { AlertTriangle, X } from 'lucide-react'
 import { api } from './lib/api'
 import type { Health, Job, JobSummary } from './types'
 import { EmptyState } from './components/EmptyState'
-import { ExtractionView } from './components/ExtractionView'
+import { JobWorkspace } from './components/JobWorkspace'
 import { Header } from './components/Header'
 import { HistoryList } from './components/HistoryList'
 import { ProcessingState } from './components/ProcessingState'
@@ -15,6 +15,8 @@ export default function App() {
   const [active, setActive] = useState<Job | null>(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  // The requirements editor widens the page while the tender PDF is open.
+  const [wide, setWide] = useState(false)
 
   const pollRef = useRef<number | null>(null)
 
@@ -122,11 +124,13 @@ export default function App() {
 
   return (
     <div className="app-backdrop min-h-screen">
-      <Header health={health} />
+      <div className="print:hidden">
+        <Header health={health} />
+      </div>
 
-      <main className="mx-auto max-w-7xl px-6 py-8">
+      <main className={`mx-auto px-6 py-8 print:max-w-none print:p-0 ${wide ? 'max-w-none' : 'max-w-7xl'}`}>
         {error && (
-          <div className="mb-5 flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+          <div className="mb-5 flex items-start gap-3 rounded-xl border border-red-200 print:hidden bg-red-50 px-4 py-3 text-sm text-red-800">
             <AlertTriangle className="mt-0.5 size-4 shrink-0" />
             <p className="flex-1">{error}</p>
             <button
@@ -141,8 +145,10 @@ export default function App() {
         )}
 
         {hasResult || processing ? (
-          <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
-            <aside className="space-y-5 lg:sticky lg:top-[81px] lg:self-start">
+          <div className={`grid gap-6 print:block ${wide ? '' : 'lg:grid-cols-[280px_1fr]'}`}>
+            <aside
+              className={`space-y-5 print:hidden lg:sticky lg:top-[81px] lg:self-start ${wide ? 'hidden' : ''}`}
+            >
               <UploadPanel
                 compact
                 onUpload={handleUpload}
@@ -161,7 +167,7 @@ export default function App() {
               {processing && active ? (
                 <ProcessingState filename={active.filename} />
               ) : (
-                hasResult && <ExtractionView job={active} />
+                hasResult && <JobWorkspace key={active.id} job={active} onWideChange={setWide} />
               )}
             </div>
           </div>
@@ -196,9 +202,8 @@ export default function App() {
         )}
       </main>
 
-      <footer className="mx-auto max-w-7xl px-6 pb-10 pt-4 text-center text-xs text-ink-400">
-        Medical Tender AI · extraction stage · product matching, coverage
-        evaluation and decision-support reporting to follow
+      <footer className="mx-auto max-w-7xl px-6 pb-10 pt-4 text-center text-xs text-ink-400 print:hidden">
+        Medical Tender AI · requirement extraction, product matching and decision-support report
       </footer>
     </div>
   )

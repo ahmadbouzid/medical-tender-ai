@@ -293,6 +293,14 @@ class Product(BaseModel):
 
     product_name: str
 
+    product_type: Optional[str] = Field(
+        default=None,
+        description=(
+            "Canonical English product type chosen from the provided list, "
+            "or 'other' when none of them is truly this kind of product."
+        ),
+    )
+
     quantity: Optional[int] = None
 
     technical_requirements: list[TechnicalRequirement]

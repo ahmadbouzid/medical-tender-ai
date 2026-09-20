@@ -1,0 +1,144 @@
+{
+  "attributes": [
+    {
+      "name": "needle_gauge",
+      "value": 25.0,
+      "min": null,
+      "max": null,
+      "unit": null,
+      "source": "owner",
+      "product": "global-medikit-aiguille-rachianesthesie-g25-90mm",
+      "confirmed_at": "2026-09-14T13:33:06.898716+00:00"
+    },
+    {
+      "name": "length",
+      "value": 10.0,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-10x10-bte100",
+      "confirmed_at": "2026-09-14T13:33:58.082127+00:00"
+    },
+    {
+      "name": "width",
+      "value": 10.0,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-10x10-bte100",
+      "confirmed_at": "2026-09-14T13:34:00.537513+00:00"
+    },
+    {
+      "name": "length",
+      "value": 8.0,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-8x4-stomato-bte200",
+      "confirmed_at": "2026-09-14T13:34:14.668475+00:00"
+    },
+    {
+      "name": "width",
+      "value": 4.0,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-8x4-stomato-bte200",
+      "confirmed_at": "2026-09-14T13:34:17.033311+00:00"
+    },
+    {
+      "name": "length",
+      "value": 7.5,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-7-5x7-5-bte100",
+      "confirmed_at": "2026-09-14T13:34:32.863052+00:00"
+    },
+    {
+      "name": "width",
+      "value": 7.5,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-7-5x7-5-bte100",
+      "confirmed_at": "2026-09-14T13:34:34.738493+00:00"
+    },
+    {
+      "name": "length",
+      "value": 8.0,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-8x7-bte100",
+      "confirmed_at": "2026-09-14T13:34:45.368445+00:00"
+    },
+    {
+      "name": "width",
+      "value": 7.0,
+      "min": null,
+      "max": null,
+      "unit": "cm",
+      "source": "owner",
+      "product": "mega-compresse-non-sterile-8x7-bte100",
+      "confirmed_at": "2026-09-14T13:34:47.731589+00:00"
+    },
+    {
+      "name": "width",
+      "value": 4.0,
+      "min": null,
+      "max": null,
+      "unit": "m",
+      "source": "owner",
+      "product": "mega-bande-gaze-7x4m",
+      "confirmed_at": "2026-09-14T13:34:59.753119+00:00"
+    },
+    {
+      "name": "width",
+      "value": 4.0,
+      "min": null,
+      "max": null,
+      "unit": null,
+      "source": "owner",
+      "product": "mega-bande-gaze-10x4",
+      "confirmed_at": "2026-09-14T13:35:10.614949+00:00"
+    },
+    {
+      "name": "width",
+      "value": 5.0,
+      "min": null,
+      "max": null,
+      "unit": "m",
+      "source": "owner",
+      "product": "mega-megafix-5m",
+      "confirmed_at": "2026-09-14T13:35:17.698867+00:00"
+    },
+    {
+      "name": "length",
+      "value": 10.0,
+      "min": null,
+      "max": null,
+      "unit": null,
+      "source": "owner",
+      "product": "mega-bande-gaze-10x4",
+      "confirmed_at": "2026-09-14T13:52:47.439409+00:00"
+    },
+    {
+      "name": "length",
+      "value": 7.0,
+      "min": null,
+      "max": null,
+      "unit": "m",
+      "source": "owner",
+      "product": "mega-bande-gaze-7x4m",
+      "confirmed_at": "2026-09-20T21:39:27.491002+00:00"
+    }
+  ]
+}
