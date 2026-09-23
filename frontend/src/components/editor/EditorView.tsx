@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
   AlertTriangle,
-  Download,
   ExternalLink,
   FileText,
   Loader2,
@@ -112,17 +111,6 @@ export function EditorView({ job, onWideChange }: Props) {
     else window.open(api.pdfUrl(job.id), '_blank', 'noopener')
   }
 
-  function download() {
-    if (!corrected) return
-    const blob = new Blob([JSON.stringify(corrected, null, 2)], { type: 'application/json' })
-    const url = URL.createObjectURL(blob)
-    const link = document.createElement('a')
-    link.href = url
-    link.download = `${job.id}-requirements.json`
-    link.click()
-    URL.revokeObjectURL(url)
-  }
-
   if (error) {
     return (
       <div className="flex items-start gap-3 rounded-2xl border border-red-200 bg-red-50 px-5 py-4 text-sm text-red-800">
@@ -146,15 +134,15 @@ export function EditorView({ job, onWideChange }: Props) {
 
   const editor = (
     <div className="animate-rise min-w-0 space-y-5">
-      {!pdfOpen && <Stats extraction={corrected} />}
+      {!pdfOpen && <Stats extraction={corrected} summary={state.summary} />}
 
       <section className="space-y-4 rounded-2xl border border-ink-200/80 bg-white p-5">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <h3 className="font-semibold text-ink-900">Review the extracted requirements</h3>
+            <h3 className="font-semibold text-ink-900">Check what was read from the tender</h3>
             <p className="mt-0.5 text-sm text-ink-500">
-              Check each line against the tender and correct what the AI got wrong. Start with the
-              lines you have a product for.
+              Compare each line with the tender and correct anything that was misread. Start with
+              the items you sell.
             </p>
           </div>
           {state.pdf_available && !pdfOpen && (
@@ -170,22 +158,22 @@ export function EditorView({ job, onWideChange }: Props) {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <Progress label="Lines you have a product for" done={summary.in_catalog_reviewed} total={summary.in_catalog} />
-          <Progress label="All lines" done={summary.reviewed} total={summary.total} />
+          <Progress label="Items you sell" done={summary.in_catalog_reviewed} total={summary.in_catalog} />
+          <Progress label="All items" done={summary.reviewed} total={summary.total} />
         </div>
 
         {(summary.edited || summary.added || summary.excluded || summary.requirement_changes) > 0 && (
           <p className="text-xs text-ink-500">
-            Your corrections: {summary.edited} line{summary.edited === 1 ? '' : 's'} edited ·{' '}
+            Your corrections: {summary.edited} item{summary.edited === 1 ? '' : 's'} changed ·{' '}
             {summary.requirement_changes} requirement change{summary.requirement_changes === 1 ? '' : 's'} ·{' '}
-            {summary.added} added · {summary.excluded} excluded. The extraction itself is kept, so every
-            change can be undone.
+            {summary.added} added · {summary.excluded} excluded. What was originally read is kept, so
+            every change can be undone.
           </p>
         )}
 
         {!state.editable && (
           <p className="rounded-lg bg-ink-50 px-3 py-2 text-sm text-ink-500">
-            The sample tender is read-only. Upload a tender to review and correct it.
+            This is an example tender and can't be changed. Upload one of your tenders to check and correct it.
           </p>
         )}
       </section>
@@ -194,8 +182,8 @@ export function EditorView({ job, onWideChange }: Props) {
         <div className="flex flex-wrap items-center gap-2">
           <div className="inline-flex rounded-lg bg-ink-100 p-0.5 text-sm font-medium">
             {([
-              ['catalog', `Your catalog lines · ${catalogCount}`],
-              ['all', `All lines · ${summary.total}`],
+              ['catalog', `Items you sell · ${catalogCount}`],
+              ['all', `All items · ${summary.total}`],
             ] as const).map(([value, text]) => (
               <button
                 key={value}
@@ -215,20 +203,10 @@ export function EditorView({ job, onWideChange }: Props) {
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search by line number or name…"
+              placeholder="Search by line number or item name…"
               className="w-full rounded-lg border border-ink-200 bg-ink-50/60 py-2 pl-9 pr-3 text-sm text-ink-900 outline-none transition placeholder:text-ink-400 focus:border-brand-400 focus:bg-white focus:ring-2 focus:ring-brand-100"
             />
           </div>
-
-          <button
-            type="button"
-            onClick={download}
-            title="Download the corrected requirements as JSON"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-ink-200 bg-white px-3 py-2 text-sm font-medium text-ink-700 transition hover:bg-ink-50"
-          >
-            <Download className="size-4" />
-            JSON
-          </button>
         </div>
 
         <div className="flex flex-wrap gap-1.5">
@@ -255,7 +233,7 @@ export function EditorView({ job, onWideChange }: Props) {
       {state.editable &&
         (adding ? (
           <div className="overflow-hidden rounded-2xl border border-brand-200 bg-white">
-            <p className="border-b border-ink-100 px-5 py-3 font-semibold text-ink-900">Add a missing tender line</p>
+            <p className="border-b border-ink-100 px-5 py-3 font-semibold text-ink-900">Add a missing item</p>
             <ItemForm
               initial={{ product_name: '', product_type: null, quantity: null, requirements: [] }}
               productTypes={state.product_types}
@@ -277,7 +255,7 @@ export function EditorView({ job, onWideChange }: Props) {
             className="flex w-full items-center justify-center gap-2 rounded-2xl border border-dashed border-ink-300 bg-white/60 py-3 text-sm font-medium text-ink-600 transition hover:border-brand-400 hover:text-brand-700"
           >
             <Plus className="size-4" />
-            Add a line the AI missed
+            Add a missing item
           </button>
         ))}
 
@@ -299,8 +277,8 @@ export function EditorView({ job, onWideChange }: Props) {
         {visible.length === 0 && (
           <p className="rounded-2xl border border-dashed border-ink-200 bg-white px-6 py-10 text-center text-sm text-ink-500">
             {focus === 'not_reviewed'
-              ? 'Everything here is reviewed. 🎉'
-              : 'No line matches the current filters.'}
+              ? 'Everything here is reviewed.'
+              : 'No item matches your search.'}
           </p>
         )}
       </div>

@@ -83,7 +83,7 @@ export function UploadPanel({
             compact ? 'text-sm' : 'text-base'
           }`}
         >
-          {busy ? 'Extracting requirements…' : 'Drop a tender PDF here'}
+          {busy ? 'Reading the tender…' : 'Drop a tender PDF here'}
         </h2>
 
         <p
@@ -92,8 +92,8 @@ export function UploadPanel({
           }`}
         >
           {busy
-            ? 'The document is being read and every technical requirement validated against the schema. This usually takes under a minute.'
-            : 'The document is sent to Gemini, which returns structured products and technical requirements validated by a strict Pydantic schema.'}
+            ? 'Every item and its requirements are being listed. Long tenders can take a few minutes.'
+            : 'Upload the tender as you received it. Every item and its technical requirements are listed for you, ready to compare with your products.'}
         </p>
 
         <div
@@ -118,7 +118,7 @@ export function UploadPanel({
             className="inline-flex items-center gap-2 rounded-xl border border-ink-200 bg-white px-4 py-2.5 text-sm font-medium text-ink-700 transition hover:border-ink-300 hover:bg-ink-50 disabled:opacity-40"
           >
             <Sparkles className="size-4 text-brand-500" />
-            Load sample extraction
+            Try an example tender
           </button>
         </div>
 
@@ -128,8 +128,8 @@ export function UploadPanel({
 
         {disabled && !busy && (
           <p className="mt-4 text-xs text-amber-700">
-            No <code className="font-mono">GEMINI_API_KEY</code> configured —
-            uploads are disabled, but the sample extraction still works.
+            Reading new tenders is not set up on this computer. You can still
+            open your past tenders and the example.
           </p>
         )}
       </div>

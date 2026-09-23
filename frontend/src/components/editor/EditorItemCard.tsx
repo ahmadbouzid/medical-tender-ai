@@ -40,6 +40,11 @@ function Tag({ className, children }: { className: string; children: ReactNode }
 
 const EDITED = 'bg-violet-50 text-violet-700 ring-violet-200'
 
+function typeLabel(type: string | null): string {
+  if (!type) return 'type not set'
+  return type === 'other' ? 'not a product you sell' : type
+}
+
 export function EditorItemCard({
   item,
   editable,
@@ -111,7 +116,7 @@ export function EditorItemCard({
             </span>
             <span className="mt-0.5 block text-xs text-ink-500">
               {item.quantity !== null && <>Quantity {item.quantity.toLocaleString('en')} · </>}
-              {item.product_type ?? 'no type'} · {item.requirements.length} requirement
+              {typeLabel(item.product_type)} · {item.requirements.length} requirement
               {item.requirements.length === 1 ? '' : 's'}
             </span>
             <span className="mt-1.5 flex flex-wrap gap-1.5">
@@ -173,19 +178,19 @@ export function EditorItemCard({
                 <ul className="space-y-1 rounded-lg bg-violet-50/50 px-3 py-2 text-xs text-ink-600">
                   {nameChanged && (
                     <li>
-                      Extracted name: “{item.original_name}”{' '}
+                      Originally read as: “{item.original_name}”{' '}
                       {editable && <UndoLink onClick={() => undoField({ product_name: item.original_name! })} />}
                     </li>
                   )}
                   {quantityChanged && (
                     <li>
-                      Extracted quantity: {item.original_quantity ?? 'none'}{' '}
+                      Quantity originally read: {item.original_quantity ?? 'none'}{' '}
                       {editable && <UndoLink onClick={() => undoField({ quantity: item.original_quantity })} />}
                     </li>
                   )}
                   {typeChanged && (
                     <li>
-                      Extracted type: {item.original_type ?? 'none'}{' '}
+                      Type originally read: {typeLabel(item.original_type)}{' '}
                       {editable && <UndoLink onClick={() => undoField({ product_type: item.original_type })} />}
                     </li>
                   )}
@@ -205,7 +210,7 @@ export function EditorItemCard({
                         )}
                         {entry.original && (
                           <p className="text-xs text-violet-700">
-                            Extracted as: {describeRequirement(entry.original)}
+                            Originally read as: {describeRequirement(entry.original)}
                           </p>
                         )}
                       </div>
@@ -283,7 +288,7 @@ export function EditorItemCard({
                     className="ml-auto inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 font-medium text-ink-600 transition hover:bg-ink-100"
                   >
                     {item.excluded ? <Undo2 className="size-3.5" /> : <Ban className="size-3.5" />}
-                    {item.excluded ? 'Bring this line back' : 'Exclude this line'}
+                    {item.excluded ? 'Bring this item back' : 'Exclude this item'}
                   </button>
                   {busy && <Loader2 className="size-4 animate-spin text-ink-400" />}
                 </div>
@@ -291,7 +296,7 @@ export function EditorItemCard({
 
               {item.excluded && (
                 <p className="text-xs text-ink-500">
-                  Excluded lines are not matched and not counted in the report.
+                  Excluded items are left out of the matching and the report.
                 </p>
               )}
             </div>

@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import { Check, Loader2 } from 'lucide-react'
 
 const STEPS = [
-  'Uploading the tender document',
-  'Reading the document with Gemini',
-  'Structuring products and requirements',
-  'Validating against the Pydantic schema',
+  'Receiving the tender',
+  'Reading the document',
+  'Listing the items and their requirements',
+  'Checking the results',
 ]
 
 export function ProcessingState({ filename }: { filename: string }) {
@@ -24,7 +24,7 @@ export function ProcessingState({ filename }: { filename: string }) {
   return (
     <div className="animate-rise rounded-2xl border border-ink-200/80 bg-white p-8 shadow-sm">
       <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">
-        Processing
+        Reading your tender
       </p>
       <h2 className="mt-1 truncate text-lg font-semibold tracking-tight text-ink-900">
         {filename}
@@ -63,6 +63,10 @@ export function ProcessingState({ filename }: { filename: string }) {
       </ol>
 
       <div className="relative mt-6 h-1.5 overflow-hidden rounded-full bg-ink-100 shimmer" />
+
+      <p className="mt-3 text-xs text-ink-500">
+        Long tenders can take a few minutes. You can leave this page open.
+      </p>
     </div>
   )
 }

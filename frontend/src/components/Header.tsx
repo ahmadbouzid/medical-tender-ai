@@ -1,4 +1,4 @@
-import { Activity, Github, Stethoscope } from 'lucide-react'
+import { Activity, Stethoscope } from 'lucide-react'
 import type { Health } from '../types'
 
 interface Props {
@@ -20,7 +20,7 @@ export function Header({ health }: Props) {
             Medical Tender AI
           </h1>
           <p className="truncate text-xs text-ink-500">
-            LLM-based extraction of technical requirements from tender documents
+            Check medical tenders against your products
           </p>
         </div>
 
@@ -33,23 +33,14 @@ export function Header({ health }: Props) {
             }`}
             title={
               live
-                ? 'GEMINI_API_KEY is configured — live extraction enabled'
-                : 'No GEMINI_API_KEY found — sample mode only'
+                ? 'New tenders can be uploaded and read'
+                : 'Reading new tenders is not set up on this computer — past tenders and the example still open'
             }
           >
             <Activity className="size-3.5" />
-            {live ? 'Extraction online' : 'Sample mode'}
+            {live ? 'Ready' : 'Example only'}
           </span>
 
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noreferrer"
-            className="hidden rounded-lg p-2 text-ink-400 transition hover:bg-ink-100 hover:text-ink-700 sm:block"
-            aria-label="Repository"
-          >
-            <Github className="size-4" />
-          </a>
         </div>
       </div>
     </header>

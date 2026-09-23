@@ -114,7 +114,7 @@ export function MatchRow({
               />
             ) : (
               <p className="text-xs text-ink-500">
-                This is the sample tender: product choices can't be changed.
+                This is an example tender: product choices can't be changed.
               </p>
             )}
 

@@ -145,7 +145,7 @@ def _load_job(job_id: str) -> Job:
     path = _job_path(job_id)
 
     if not path.exists():
-        raise HTTPException(status_code=404, detail="Extraction not found")
+        raise HTTPException(status_code=404, detail="This tender was not found")
 
     return Job.model_validate_json(path.read_text(encoding="utf-8"))
 
@@ -240,7 +240,7 @@ async def create_extraction(
 
     if not (file.filename or "").lower().endswith(".pdf"):
         raise HTTPException(
-            status_code=400, detail="Only PDF tenders are supported"
+            status_code=400, detail="Please upload the tender as a PDF file"
         )
 
     job_id = uuid.uuid4().hex[:12]
@@ -286,7 +286,7 @@ def sample_extraction() -> Job:
     """Return a stored extraction, so the UI is demoable without an API key."""
 
     if not SAMPLE_PATH.exists():
-        raise HTTPException(status_code=404, detail="No sample available")
+        raise HTTPException(status_code=404, detail="The example tender is not available")
 
     extraction = TenderExtraction.model_validate(
         json.loads(SAMPLE_PATH.read_text(encoding="utf-8"))
@@ -294,7 +294,7 @@ def sample_extraction() -> Job:
 
     return Job(
         id="sample",
-        filename="tender.pdf (sample)",
+        filename="Example tender",
         status="succeeded",
         created_at=_now(),
         finished_at=_now(),
@@ -323,7 +323,10 @@ def _catalog():
     if not DB_PATH.exists():
         raise HTTPException(
             status_code=503,
-            detail="Product database not built. Run: python -m src.database.seed",
+            detail=(
+                "Your product catalog is not set up yet. "
+                "Ask whoever installed the app to load it."
+            ),
         )
 
     connection = connect()
@@ -337,7 +340,7 @@ def _finished_job(job_id: str) -> Job:
     job = sample_extraction() if job_id == "sample" else _load_job(job_id)
 
     if job.status != "succeeded" or job.result is None:
-        raise HTTPException(status_code=409, detail="Extraction has not finished")
+        raise HTTPException(status_code=409, detail="This tender is still being read")
 
     return job
 
@@ -354,7 +357,7 @@ def _matching(job: Job, catalog=None) -> MatchingReport:
 
 def _editable_job(job_id: str, item_index: int) -> Job:
     if job_id == "sample":
-        raise HTTPException(status_code=400, detail="The sample extraction is read-only")
+        raise HTTPException(status_code=400, detail="The example tender can't be changed")
 
     job = _finished_job(job_id)
 
@@ -512,7 +515,7 @@ def save_decision(job_id: str, decision: DecisionInput) -> DecisionReport:
     """Save the owner's verdict override (or none) and note."""
 
     if job_id == "sample":
-        raise HTTPException(status_code=400, detail="The sample extraction is read-only")
+        raise HTTPException(status_code=400, detail="The example tender can't be changed")
 
     job = _finished_job(job_id)
     rule_verdict = build_decision(_matching(job)).rule_verdict
@@ -799,7 +802,7 @@ def undo_item_changes(job_id: str, item_index: int) -> EditorState:
 
     if is_added(job.result, item_index):
         raise HTTPException(
-            status_code=400, detail="This item was added by you; exclude it instead"
+            status_code=400, detail="You added this item yourself: exclude it instead"
         )
 
     _save_correction(job, item_index, as_correction(job.result.products[item_index]))
@@ -812,7 +815,7 @@ def add_item(job_id: str, data: ItemInput) -> EditorState:
     """Add a tender line the extraction missed."""
 
     if job_id == "sample":
-        raise HTTPException(status_code=400, detail="The sample extraction is read-only")
+        raise HTTPException(status_code=400, detail="The example tender can't be changed")
 
     job = _finished_job(job_id)
     job.corrections.added.append(as_product(_to_correction(data)))

@@ -9,6 +9,9 @@ import { HistoryList } from './components/HistoryList'
 import { ProcessingState } from './components/ProcessingState'
 import { UploadPanel } from './components/UploadPanel'
 
+const READ_FAILED =
+  'This tender could not be read. Check that the PDF opens correctly on your computer, then upload it again.'
+
 export default function App() {
   const [health, setHealth] = useState<Health | null>(null)
   const [jobs, setJobs] = useState<JobSummary[]>([])
@@ -30,7 +33,7 @@ export default function App() {
       .then(setHealth)
       .catch(() =>
         setError(
-          'Cannot reach the API. Start it with: uvicorn src.api.main:app --reload',
+          'The app is not responding. Make sure it is running, then reload this page.',
         ),
       )
     refreshList()
@@ -66,7 +69,8 @@ export default function App() {
             refreshList()
 
             if (job.status === 'failed') {
-              setError(job.error ?? 'Extraction failed.')
+              // The technical cause stays in the tender file for troubleshooting.
+              setError(READ_FAILED)
             }
           }
         } catch (cause) {
@@ -114,6 +118,8 @@ export default function App() {
         setBusy(true)
         poll(id)
       }
+
+      if (job.status === 'failed') setError(READ_FAILED)
     } catch (cause) {
       setError((cause as Error).message)
     }
@@ -175,12 +181,12 @@ export default function App() {
           <div className="mx-auto max-w-3xl space-y-6">
             <div className="text-center">
               <h2 className="text-2xl font-semibold tracking-tight text-ink-900">
-                Turn a tender into structured requirements
+                Is this tender worth bidding on?
               </h2>
               <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-ink-500">
-                Upload a medical tender document and every product and its
-                technical requirements are extracted, typed and validated — ready
-                for product matching and coverage analysis.
+                Upload a medical tender: every item and its requirements are read
+                for you, compared with your products, and summed up in a clear
+                recommendation.
               </p>
             </div>
 
@@ -203,7 +209,7 @@ export default function App() {
       </main>
 
       <footer className="mx-auto max-w-7xl px-6 pb-10 pt-4 text-center text-xs text-ink-400 print:hidden">
-        Medical Tender AI · requirement extraction, product matching and decision-support report
+        Medical Tender AI · read a tender, match your products, decide whether to bid
       </footer>
     </div>
   )

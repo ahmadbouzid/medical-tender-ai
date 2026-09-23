@@ -28,7 +28,7 @@ export function HistoryList({ jobs, activeId, onSelect }: Props) {
   return (
     <section>
       <h2 className="mb-2.5 px-1 text-xs font-semibold uppercase tracking-wide text-ink-500">
-        Previous extractions
+        Your tenders
       </h2>
 
       <ul className="space-y-1.5">
@@ -55,8 +55,9 @@ export function HistoryList({ jobs, activeId, onSelect }: Props) {
                   <span className="block text-[11px] text-ink-500">
                     {formatTime(job.created_at)}
                     {job.status === 'succeeded' &&
-                      ` · ${job.product_count} products · ${job.requirement_count} requirements`}
-                    {job.status === 'failed' && ' · failed'}
+                      ` · ${job.product_count} items`}
+                    {job.status === 'failed' && ' · could not be read'}
+                    {(job.status === 'pending' || job.status === 'running') && ' · being read…'}
                   </span>
                 </span>
               </button>

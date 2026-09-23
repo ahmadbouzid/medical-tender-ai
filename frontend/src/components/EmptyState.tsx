@@ -1,20 +1,20 @@
-import { FileSearch, ShieldCheck, Table2 } from 'lucide-react'
+import { FileSearch, ListChecks, PackageCheck } from 'lucide-react'
 
 const POINTS = [
   {
     icon: FileSearch,
-    title: 'Reads the tender as a document',
-    body: 'The PDF is passed to Gemini directly, so tables and layout survive instead of being flattened into text.',
+    title: 'Reads the tender for you',
+    body: 'Upload the PDF as you received it.',
   },
   {
-    icon: Table2,
-    title: 'Produces typed requirements',
-    body: 'Every requirement is classified as a minimum, maximum, exact value, range, boolean or descriptive specification.',
+    icon: ListChecks,
+    title: 'Lists what each item requires',
+    body: 'Every item comes with its quantity and requirements, ready for you to check.',
   },
   {
-    icon: ShieldCheck,
-    title: 'Rejects malformed output',
-    body: 'A Pydantic model enforces each type — a range without bounds or a minimum without ">=" never reaches the screen.',
+    icon: PackageCheck,
+    title: 'Compares with your products',
+    body: 'Each line is checked against your catalog, with a clear recommendation: bid, check first, or skip.',
   },
 ]
 

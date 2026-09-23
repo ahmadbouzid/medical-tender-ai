@@ -8,7 +8,7 @@ export function TenderHeader({ job }: { job: Job }) {
     <div className="rounded-2xl border border-ink-200/80 bg-gradient-to-br from-ink-900 to-ink-800 p-6 text-white shadow-lg shadow-ink-900/10">
       <div className="flex items-center gap-2 text-xs font-medium text-brand-300">
         <FileCheck2 className="size-3.5" />
-        Schema-validated extraction
+        Tender
       </div>
 
       <h2 className="mt-2.5 text-xl font-semibold leading-snug tracking-tight">

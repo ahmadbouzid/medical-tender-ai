@@ -46,7 +46,7 @@ export function OwnerDecisionPanel({ report, editable, onSave }: Props) {
 
       {!editable && (
         <p className="mt-3 rounded-lg bg-ink-50 px-3 py-2 text-sm text-ink-500">
-          The sample tender is read-only. Upload a tender to record your decision.
+          This is an example tender and can't be changed. Upload one of your tenders to record your decision.
         </p>
       )}
 

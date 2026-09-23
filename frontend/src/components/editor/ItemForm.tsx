@@ -33,7 +33,8 @@ function toDraft(requirement: RequirementInput): Draft {
   return {
     key: nextKey++,
     original_index: requirement.original_index,
-    parameter: requirement.parameter,
+    // Shown with spaces; the server turns it back into the stored name.
+    parameter: requirement.parameter.replaceAll('_', ' '),
     requirement_type: requirement.requirement_type,
     value: typeof value === 'boolean' || value === null ? '' : String(value),
     yes: value !== false,
@@ -171,9 +172,7 @@ export function ItemForm({
     <form onSubmit={submit} className="space-y-4 bg-ink-50/50 px-5 py-4">
       <datalist id="known-parameters">
         {parameters.map((parameter) => (
-          <option key={parameter} value={parameter}>
-            {humanize(parameter)}
-          </option>
+          <option key={parameter} value={parameter.replaceAll('_', ' ')} />
         ))}
       </datalist>
 
